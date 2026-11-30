@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeor Solutions - Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Primeor Solutions</h1>
+        <p>Creative Image Gallery & Slideshow</p>
+    </header>
+
+    <main>
+        <!-- Automatic Image Slideshow -->
+        <section class="slideshow-section">
+            <h2>Featured Gallery</h2>
+
+            <div class="slideshow">
+                <img class="slide slide-one"
+                     src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200"
+                     alt="Beautiful mountain landscape">
+
+                <img class="slide slide-two"
+                     src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200"
+                     alt="Lake surrounded by mountains">
+
+                <img class="slide slide-three"
+                     src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1200"
+                     alt="Sunrise over a green landscape">
+
+                <img class="slide slide-four"
+                     src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200"
+                     alt="Sunlight in a forest">
+            </div>
+        </section>
+
+        <!-- Clickable Image Gallery -->
+        <section class="gallery-section" id="gallery">
+            <h2>Explore Our Images</h2>
+            <p class="section-description">
+                Click any image to view it in a larger size.
+            </p>
+
+            <div class="gallery">
+                <a href="#view1">
+                    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600"
+                         alt="Mountain landscape">
+                </a>
+
+                <a href="#view2">
+                    <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=600"
+                         alt="Beautiful lake">
+                </a>
+
+                <a href="#view3">
+                    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600"
+                         alt="Sunrise landscape">
+                </a>
+
+                <a href="#view4">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+                         alt="Green forest">
+                </a>
+            </div>
+        </section>
+
+        <!-- Enlarged Images -->
+        <div class="lightbox" id="view1">
+            <a href="#gallery" class="close">×</a>
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200"
+                 alt="Mountain landscape enlarged">
+        </div>
+
+        <div class="lightbox" id="view2">
+            <a href="#gallery" class="close">×</a>
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200"
+                 alt="Beautiful lake enlarged">
+        </div>
+
+        <div class="lightbox" id="view3">
+            <a href="#gallery" class="close">×</a>
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1200"
+                 alt="Sunrise landscape enlarged">
+        </div>
+
+        <div class="lightbox" id="view4">
+            <a href="#gallery" class="close">×</a>
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200"
+                 alt="Green forest enlarged">
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Primeor Solutions. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

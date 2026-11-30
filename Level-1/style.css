@@ -1,0 +1,231 @@
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7fb;
+    color: #243047;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.navbar {
+    background-color: #102a43;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar h2 {
+    font-size: 24px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+/* Home Section */
+.hero {
+    text-align: center;
+    padding: 65px 7%;
+    background-color: #e0f2fe;
+}
+
+.hero h1 {
+    font-size: 36px;
+    color: #102a43;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+    border-radius: 14px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* About Section */
+.about,
+.contact {
+    padding: 55px 7%;
+    text-align: center;
+}
+
+.about h2,
+.contact h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #102a43;
+}
+
+.about p {
+    max-width: 750px;
+    margin: 10px auto;
+}
+
+/* Contact Form */
+form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #38bdf8;
+}
+
+form button {
+    padding: 13px;
+    background-color: #102a43;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover {
+    background-color: #2563eb;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #102a43;
+    color: white;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 40px 5%;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .about,
+    .contact {
+        padding: 40px 5%;
+    }
+}
+/* JavaScript Activities */
+.javascript-tasks {
+    padding: 50px 7%;
+    text-align: center;
+    background-color: #eaf2f8;
+}
+
+.javascript-tasks h2 {
+    color: #102a43;
+    margin-bottom: 25px;
+}
+
+.javascript-tasks h3 {
+    margin: 25px 0 12px;
+    color: #2563eb;
+}
+
+.javascript-tasks button {
+    padding: 12px 22px;
+    margin: 10px;
+    background-color: #102a43;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.javascript-tasks button:hover {
+    background-color: #2563eb;
+}
+
+.javascript-tasks input {
+    max-width: 220px;
+    margin: 8px;
+}
+
+.javascript-tasks p {
+    margin: 12px;
+}
+
+/* Small mobile screens */
+@media (max-width: 600px) {
+    .javascript-tasks {
+        padding: 35px 5%;
+    }
+
+    .javascript-tasks input {
+        max-width: 100%;
+        margin: 8px 0;
+    }
+}

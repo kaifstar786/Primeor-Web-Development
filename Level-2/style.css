@@ -1,0 +1,166 @@
+
+/* General Styling */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #243047;
+}
+
+/* Header and Navigation */
+.site-header {
+    background-color: #102a43;
+    color: white;
+    padding: 18px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navigation a:hover {
+    color: #7dd3fc;
+}
+
+#menu-toggle,
+.menu-icon {
+    display: none;
+}
+
+/* Headings */
+h2 {
+    color: #102a43;
+    font-weight: bold;
+}
+
+/* Card */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Feature Boxes */
+.feature-box {
+    background-color: #e0f2fe;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+}
+
+/* Services */
+.service-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.service-box:hover {
+    transform: translateY(-5px);
+    background-color: #e0f2fe;
+}
+
+/* Footer */
+.site-footer {
+    background-color: #102a43;
+    color: white;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .brand {
+        font-size: 22px;
+    }
+
+    .navigation {
+        gap: 15px;
+    }
+
+    .card img {
+        height: 220px;
+    }
+}
+
+/* Mobile Hamburger Menu */
+@media (max-width: 576px) {
+    .nav-container {
+        flex-wrap: wrap;
+    }
+
+    .menu-icon {
+        display: block;
+        font-size: 28px;
+        cursor: pointer;
+        color: white;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        gap: 0;
+        padding-top: 15px;
+    }
+
+    .navigation a {
+        padding: 12px 0;
+        border-top: 1px solid #49647d;
+    }
+
+    #menu-toggle:checked ~ .navigation {
+        display: flex;
+    }
+
+    .card img {
+        height: 190px;
+    }
+
+    .feature-box,
+    .service-box {
+        padding: 20px;
+    }
+}
